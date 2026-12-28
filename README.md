@@ -1,4 +1,4 @@
-![Dragon Quest I & II HD-2D Remake — Tradução PT-BR](imagens/banner.png)
+![Dragon Quest I & II HD-2D Remake — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🐉 Dragon Quest I & II HD-2D Remake (PC) — Tradução PT-BR
 
