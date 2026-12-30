@@ -23,12 +23,10 @@ fim desta página).*
 |---|---|
 | ![Tela de título](imagens/fotos/01.jpg) | ![Dragon Quest I: escolha do jogo](imagens/fotos/02.jpg) |
 | Tela de título | Dragon Quest I: escolha do jogo |
-| ![Dragon Quest II: escolha do jogo](imagens/fotos/03.jpg) | ![Dragon Quest I: menu de campo](imagens/fotos/05.jpg) |
-| Dragon Quest II: escolha do jogo | Dragon Quest I: menu de campo |
 | ![Dragon Quest II: abertura](imagens/fotos/06.jpg) | ![Dragon Quest II: diálogo da história](imagens/fotos/04.jpg) |
 | Dragon Quest II: abertura | Dragon Quest II: diálogo da história |
-| ![Dragon Quest II: batalha](imagens/fotos/07.jpg) | |
-| Dragon Quest II: batalha | |
+| ![Dragon Quest I: menu de campo](imagens/fotos/05.jpg) | ![Dragon Quest II: batalha](imagens/fotos/07.jpg) |
+| Dragon Quest I: menu de campo | Dragon Quest II: batalha |
 
 
 ## 📥 Download
