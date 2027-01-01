@@ -12,7 +12,7 @@ Tradução de fã do **Dragon Quest I & II HD-2D Remake** (PC, Steam).
 **Tradução completa para o português do Brasil** dos dois jogos, com menus, história, diálogos, magias, itens,
 monstros, lugares e descrições em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Square Enix (veja o aviso legal no
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Square Enix (veja o aviso legal no
 fim desta página).*
 
 > ✅ Os dois jogos estão traduzidos por inteiro. Se achar algum problema, abra uma [issue](../../issues).
@@ -62,15 +62,15 @@ tradução e um guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação** ab
   Malevolash → Malaçoite · Hextract → Extrato de Bruxa*.
 - **Monstros:** traduzidos, com graça (*Dracky → Draculino · Madusa → Doidusa · Hula Ruler → Rei do Rebolado ·
   Drohl Drone → Babão Operário*); Slime, Golem e Orc ficam, porque já são palavras do português.
-- **Cidades:** os nomes próprios ficam (Midenhall, Moonbrooke, Cannock, Tantegel); as que são piada ou descrição foram
-  recriadas (*Rippleport → Porto Marola · Leftwyne → Vila Poente*).
+- **Cidades:** os nomes próprios ficam (Midenhall, Cannock, Tantegel); as que são piada ou descrição foram
+  recriadas (*Rippleport → Porto Marola · Moonbrooke → Ribeiralua · Leftwyne → Vila Poente*).
 - **Dificuldades:** *Missão Draculino*, *Missão Dragão* e *Missão Draconiana*.
 
 ## 🚫 O que não foi traduzido (de propósito)
 
 | O quê | Por quê |
 |---|---|
-| Nomes próprios (Erdrick, Alefgard, Gwaelin, Midenhall, Cannock, Moonbrooke, Hargon…) | São nomes, iguais em todas as versões do jogo. |
+| Nomes próprios (Erdrick, Alefgard, Gwaelin, Midenhall, Cannock, Hargon…) | São nomes, iguais em todas as versões do jogo. |
 | Imagens das Dicas de Viagem e do tutorial (telas de exemplo do menu) | São capturas da tela em inglês; o texto das dicas em si está traduzido. |
 | Logotipos | Arte e marcas registradas. |
 | Créditos finais (cargos e nomes da equipe) | Ficam como no original. |
@@ -135,7 +135,7 @@ história e o jeito de falar de cada personagem, e testado no jogo. Se achar uma
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Square Enix ou qualquer outra empresa envolvida no jogo. O projeto não é oficial,
   nem aprovado ou apoiado por elas.
 - *Dragon Quest I & II HD-2D Remake* e todos os nomes, marcas e personagens pertencem aos seus donos
